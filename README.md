@@ -362,8 +362,8 @@ graph LR
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/microcontroller-agent.git
-cd microcontroller-agent
+git clone https://github.com/MakadiyaHarsh/microcontroller_agent.git
+cd microcontroller_agent
 
 # 2. Install Arduino CLI (if not already installed)
 curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh | sh
@@ -547,7 +547,7 @@ Contributions are welcome! Here's how you can help:
 
 ```bash
 # Fork and clone
-git clone https://github.com/HarshMakadiya/microcontroller-agent.git
+git clone https://github.com/MakadiyaHarsh/microcontroller-agent.git
 
 # Create a feature branch
 git checkout -b feature/stm32-support
@@ -570,5 +570,5 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 </p>
 
 <p align="center">
-  Made with 🧠 + 🔌 by <a href="https://github.com/yourusername">Harsh</a>
+  Made with 🧠 + 🔌 by <a href="https://github.com/MakadiyaHarsh">Harsh</a>
 </p>
