@@ -547,7 +547,7 @@ Contributions are welcome! Here's how you can help:
 
 ```bash
 # Fork and clone
-git clone https://github.com/yourusername/microcontroller-agent.git
+git clone https://github.com/HarshMakadiya/microcontroller-agent.git
 
 # Create a feature branch
 git checkout -b feature/stm32-support
